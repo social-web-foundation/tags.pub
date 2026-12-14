@@ -32,7 +32,7 @@
     "@evanp/activitypub-nock": "^2.1.1",
     "activitystrea.ms": "^4.1.2",
     "nock": "^15.0.7",
-    "redis": "^6.3.1",
+    "redis": "^6.4.0",
     "sequelize": "^6.37.8",
     "standard": "^17.1.2",
     "supertest": "^7.3.2"
