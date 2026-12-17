@@ -11,7 +11,7 @@ and this project adheres to
 
 ## [Unreleased]
 
-## [0.50.0] - 2026-12-17
+## [0.41.0] - 2026-12-17
 
 ### Added
 
@@ -849,8 +849,8 @@ unusual X-RateLimit-Reset values.
 
 - Upgrade activitypub-bot (through 0.16.3)
 
-[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.50.0...HEAD
-[0.50.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.3...v0.50.0
+[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.41.0...HEAD
+[0.41.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.3...v0.41.0
 [0.40.3]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.2...v0.40.3
 [0.40.2]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.1...v0.40.2
 [0.40.1]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.0...v0.40.1
