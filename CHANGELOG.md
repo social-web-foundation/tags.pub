@@ -11,6 +11,10 @@ and this project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- Update activitypub-bot.
+
 ## [0.40.3] - 2026-11-24
 
 ### Changed
