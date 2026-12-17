@@ -11,9 +11,30 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.50.0] - 2026-12-17
+
+### Added
+
+- Accept incoming Ed25519 RFC 9421 HTTP Message Signatures through
+  activitypub-bot.
+- Support RSA and Ed25519 Multikey public keys, including keys embedded or
+  referenced in actors' `authentication` properties.
+
 ### Changed
 
-- Update activitypub-bot.
+- Update activitypub-bot from 0.59.0 to 0.60.1.
+- Advertise HTTP Message Signature requirements without prescribing a signing
+  algorithm in `Accept-Signature` response headers.
+- Update development dependencies: activitypub-nock, activitystrea.ms, nock,
+  and redis, and the transitive cross-spawn dependency.
+
+### Fixed
+
+- Verify HTTP signature body digests against the exact received bytes.
+- Prefer populated objects over ID-only references when resolving remote
+  objects with duplicate IDs.
+- Bundle missing FEP JSON-LD contexts and update existing context definitions
+  for offline use.
 
 ## [0.40.3] - 2026-11-24
 
@@ -828,7 +849,8 @@ unusual X-RateLimit-Reset values.
 
 - Upgrade activitypub-bot (through 0.16.3)
 
-[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.3...HEAD
+[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.50.0...HEAD
+[0.50.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.3...v0.50.0
 [0.40.3]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.2...v0.40.3
 [0.40.2]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.1...v0.40.2
 [0.40.1]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.0...v0.40.1
