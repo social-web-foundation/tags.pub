@@ -11,6 +11,12 @@ and this project adheres to
 
 ## [Unreleased]
 
+### Fixed
+
+- Use the same normalized username for hashtag bots and their contexts,
+  preventing `Mismatched context` errors and inbox HTTP 500 responses for
+  names requiring normalization.
+
 ## [0.42.0] - 2026-12-27
 
 ### Added
