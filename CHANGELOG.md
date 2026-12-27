@@ -11,6 +11,32 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.42.0] - 2026-12-27
+
+### Added
+
+- Render more Activity Streams activity, actor, and object types in profile
+  feeds through ap-components.
+- Serve the default ap-components stylesheet at `GET /css/default.css`.
+
+### Changed
+
+- Update activitypub-bot.
+- Refresh profile page cards, layouts, feed selectors, and loading
+  placeholders with the default ap-components theme, including light and dark
+  colour schemes.
+- Normalize profile and feed content through JSON-LD models, including
+  language maps and publication timestamps.
+- Update transitive dependencies: ap-components, DOMPurify, http-message-sig,
+  structured-headers, and semver.
+
+### Fixed
+
+- Improve actor layouts, icon rendering, Activity Streams type selection,
+  and HTML link handling, including Mention and Hashtag link destinations.
+- Reuse embedded collection pages without fetching them again and avoid
+  duplicate card borders.
+
 ## [0.41.0] - 2026-12-17
 
 ### Added
@@ -849,7 +875,8 @@ unusual X-RateLimit-Reset values.
 
 - Upgrade activitypub-bot (through 0.16.3)
 
-[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.41.0...HEAD
+[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.0...HEAD
+[0.42.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.41.0...v0.42.0
 [0.41.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.3...v0.41.0
 [0.40.3]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.2...v0.40.3
 [0.40.2]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.1...v0.40.2
