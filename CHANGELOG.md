@@ -11,6 +11,8 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.42.1] - 2026-12-27
+
 ### Fixed
 
 - Use the same normalized username for hashtag bots and their contexts,
@@ -881,7 +883,8 @@ unusual X-RateLimit-Reset values.
 
 - Upgrade activitypub-bot (through 0.16.3)
 
-[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.0...HEAD
+[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.1...HEAD
+[0.42.1]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.0...v0.42.1
 [0.42.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.41.0...v0.42.0
 [0.41.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.3...v0.41.0
 [0.40.3]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.2...v0.40.3
