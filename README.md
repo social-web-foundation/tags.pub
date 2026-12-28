@@ -2,7 +2,10 @@
 
 A global hashtag server for the ActivityPub network.
 
-tags.pub is a server for the ActivityPub network. It provides one account like `foo@tags.pub` for every hashtag like `#foo`. When public content is posted on the ActivityPub network with that hashtag, the `foo@tags.pub` account shares the content to its followers.
+tags.pub is a server for the ActivityPub network. It provides one account like
+`foo@tags.pub` for every hashtag like `#foo`. When public content is posted on
+the ActivityPub network with that hashtag, the `foo@tags.pub` account shares the
+content to its followers.
 
 More information is available at [https://tags.pub/](https://tags.pub/).
 
@@ -18,9 +21,15 @@ Vulnerabilities can be reported privately at <https://github.com/social-web-foun
 
 ## Contributing
 
-The server is based on [activitypub-bot](https://github.com/evanp/activitypub-bot), a server-side bot framework.
+The server is based on
+[activitypub-bot](https://github.com/evanp/activitypub-bot), a server-side bot
+framework.
 
-PRs are welcome; code should be formatted in StandardJS. New PRs should link to a GitHub issue and should include a unit test for the feature added/bug fixed.
+PRs are welcome. Link to a GitHub issue and include a unit test for the
+feature or bug fix.
+
+Run `npm run lint` to check JavaScript with ESLint and neostandard
+(`lint:js`) and Markdown with markdownlint-cli2 (`lint:md`).
 
 Run `npm test` to test with in-memory SQLite. The relay-server suite is skipped
 with this backend because it requires concurrent transactions.
@@ -53,4 +62,7 @@ GNU Affero General Public License for more details.
 You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-tagbot.svg and tagbot.png images are based on [Tag](https://thenounproject.com/icon/tag-2028454/) by [Guru](https://thenounproject.com/creator/gurupurnima4/). Available under the Creative Commons Attribution license.
+tagbot.svg and tagbot.png images are based on
+[Tag](https://thenounproject.com/icon/tag-2028454/) by
+[Guru](https://thenounproject.com/creator/gurupurnima4/). Available under the
+Creative Commons Attribution license.

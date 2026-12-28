@@ -11,6 +11,12 @@ and this project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- Replace StandardJS with ESLint and neostandard for JavaScript and add
+  markdownlint-cli2 for Markdown. Run both checks with `npm run lint` locally
+  and before release tests.
+
 ## [0.43.0] - 2026-12-28
 
 ### Changed
@@ -246,7 +252,9 @@ Blocklist wasn't working on mixed-case tagnames.
 
 ### Added
 
-- HASHTAG_BLOCKLIST environment variable is a comma-separated list of hashtags to skip on the server. Hashtags on this list will not be given profiles or user accounts.
+- HASHTAG_BLOCKLIST environment variable is a comma-separated list of hashtags
+  to skip on the server. Hashtags on this list will not be given profiles or
+  user accounts.
 
 ## [0.32.1] - 2026-06-30
 
@@ -282,7 +290,8 @@ Blocklist wasn't working on mixed-case tagnames.
 
 ### Added
 
-- Upgrade activitypub-bot with better nodeinfo standard support and support for forceUnsubscribe in MastodonRelayClient
+- Upgrade activitypub-bot with better nodeinfo standard support and support for
+  forceUnsubscribe in MastodonRelayClient
 - FORCE_UNSUBSCRIBE environment variable to unsubscribe the relay bot from
   remote servers
 
@@ -300,14 +309,16 @@ Blocklist wasn't working on mixed-case tagnames.
 
 ### Fixed
 
-- Check for block on Announce.object as well as on the actor, to get around bug in Mastodon that lets remote servers fetch an actor even if blocked.
+- Check for block on Announce.object as well as on the actor, to get around bug
+  in Mastodon that lets remote servers fetch an actor even if blocked.
 - Links to Social Web Foundation only in the home page.
 
 ## [0.30.4] - 2026-06-04
 
 ### Added
 
-- Links to Social Web Foundation and Sovereign Tech Agency much earlier in the home page.
+- Links to Social Web Foundation and Sovereign Tech Agency much earlier in the
+  home page.
 
 ## [0.30.3] - 2026-06-04
 
@@ -319,17 +330,20 @@ Blocklist wasn't working on mixed-case tagnames.
 
 ### Fixed
 
-- Check error codes when fetching actor to determine if it suggests that the actor is blocking the server or bot. If so, don't share content.
+- Check error codes when fetching actor to determine if it suggests that the
+  actor is blocking the server or bot. If so, don't share content.
 
 ### Changed
 
-- Upgrade activitypub-bot with less aggressive caching for actors so that adding #NoBots or equivalent to profile will be respected immediately.
+- Upgrade activitypub-bot with less aggressive caching for actors so that adding
+  #NoBots or equivalent to profile will be respected immediately.
 
 ## [0.30.1] - 2026-05-28
 
 ### Changed
 
-- Upgrade activitypub-bot with better status codes for invalid signatures or missing keys.
+- Upgrade activitypub-bot with better status codes for invalid signatures or
+  missing keys.
 
 ## [0.30.0] - 2026-05-28
 
@@ -369,7 +383,8 @@ Blocklist wasn't working on mixed-case tagnames.
 
 ### Fixed
 
-- Upgraded activitypub-bot to use keep-alive connections and to properly timeout requests.
+- Upgraded activitypub-bot to use keep-alive connections and to properly timeout
+  requests.
 
 ## [0.28.16] - 2026-05-12
 
@@ -381,7 +396,8 @@ Blocklist wasn't working on mixed-case tagnames.
 
 ### Changed
 
-- Upgraded activitypub-bot for more lenient handling of 404 signature error status (Threads) and mismatched object id/url pairs (GoToSocial).
+- Upgraded activitypub-bot for more lenient handling of 404 signature error
+  status (Threads) and mismatched object id/url pairs (GoToSocial).
 - Upgraded activitypub-nock for better match between object id and URL.
 
 ## [0.28.14] - 2026-05-11
@@ -395,13 +411,15 @@ unusual X-RateLimit-Reset values.
 
 ### Changed
 
-- Upgraded activitypub-bot to have better error handling in queues and depend on inbox forwarding for remote collections if possible.
+- Upgraded activitypub-bot to have better error handling in queues and depend on
+  inbox forwarding for remote collections if possible.
 
 ## [0.28.12] - 2026-05-10
 
 ### Changed
 
-- Upgraded activitypub-bot to use persistent remote object cache and reduce memory usage.
+- Upgraded activitypub-bot to use persistent remote object cache and reduce
+  memory usage.
 
 ## [0.28.11] - 2026-05-09
 
@@ -466,7 +484,8 @@ unusual X-RateLimit-Reset values.
 
 ### Fixed
 
-- Use activitypub-bot 0.45.4 to fix issues with throttled distributions failing instead of retrying.
+- Use activitypub-bot 0.45.4 to fix issues with throttled distributions failing
+  instead of retrying.
 
 ## [0.28.2] - 2026-04-24
 
