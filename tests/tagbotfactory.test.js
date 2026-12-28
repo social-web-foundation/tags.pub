@@ -8,6 +8,12 @@ describe('TagBotFactory', async () => {
     assert.strictEqual(typeof TagBotFactory, 'function')
   })
 
+  it('opts in to public activity delivery', async () => {
+    const { TagBotFactory } = await import('../lib/tagbotfactory.js')
+    const factory = new TagBotFactory()
+    assert.strictEqual(factory.handlesPublic, true)
+  })
+
   it('uses the normalized username for the bot and its context', async () => {
     const { TagBotFactory } = await import('../lib/tagbotfactory.js')
     const factory = new TagBotFactory()
