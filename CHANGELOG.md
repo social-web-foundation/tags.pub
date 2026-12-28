@@ -11,6 +11,16 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.43.0] - 2026-12-28
+
+### Changed
+
+- Update activitypub-bot and enable queued public delivery for
+  `TagBotFactory`. Actor inboxes can now return HTTP 202 without waiting for
+  hashtag processing.
+- Update mysql2 and sql-escaper, removing the transitive dependency on
+  named-placeholders.
+
 ## [0.42.1] - 2026-12-27
 
 ### Fixed
@@ -883,7 +893,8 @@ unusual X-RateLimit-Reset values.
 
 - Upgrade activitypub-bot (through 0.16.3)
 
-[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.1...HEAD
+[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.43.0...HEAD
+[0.43.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.1...v0.43.0
 [0.42.1]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.0...v0.42.1
 [0.42.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.41.0...v0.42.0
 [0.41.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.40.3...v0.41.0
