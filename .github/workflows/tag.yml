@@ -12,6 +12,13 @@ permissions:
 
 jobs:
 
+  lintWorkflows:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Lint workflows
+        uses: docker://rhysd/actionlint:1.7.12
+
   runTests:
     runs-on: ubuntu-latest
     strategy:
@@ -100,7 +107,7 @@ jobs:
 
   build-and-push:
     if: github.ref_type == 'tag'
-    needs: [runTests, postgresIntegrationTests, sqliteIntegrationTests]
+    needs: [lintWorkflows, runTests, postgresIntegrationTests, sqliteIntegrationTests]
     runs-on: ubuntu-latest
     env:
       IMAGE_NAME: ghcr.io/${{ github.repository }}
@@ -136,13 +143,11 @@ jobs:
         id: get_version
         run: |
           FULL_VERSION=${GITHUB_REF#refs/tags/v}
-          MAJOR=$(echo $FULL_VERSION | cut -d. -f1)
-          MINOR=$(echo $FULL_VERSION | cut -d. -f2)
-          PATCH=$(echo $FULL_VERSION | cut -d. -f3)
-
-          echo "FULL_VERSION=$FULL_VERSION" >> $GITHUB_OUTPUT
-          echo "MAJOR_VERSION=$MAJOR" >> $GITHUB_OUTPUT
-          echo "MAJOR_MINOR_VERSION=$MAJOR.$MINOR" >> $GITHUB_OUTPUT
+          {
+            echo "FULL_VERSION=$FULL_VERSION"
+            echo "MAJOR_VERSION=${FULL_VERSION%%.*}"
+            echo "MAJOR_MINOR_VERSION=${FULL_VERSION%.*}"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Build Docker image
         id: build_image
@@ -181,7 +186,7 @@ jobs:
               "$SMOKE_IMAGE"
 
             ready=false
-            for attempt in {1..60}; do
+            for _ in {1..60}; do
               if curl --fail --silent --max-time 2 http://127.0.0.1:9000/readyz; then
                 ready=true
                 break
