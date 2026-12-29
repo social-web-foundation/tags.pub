@@ -17,6 +17,8 @@ and this project adheres to
   markdownlint-cli2 for Markdown. Run both checks with `npm run lint` locally
   and before release tests.
 - Added an avatar and a better description for the _followback bot.
+- Changed the documentation for opting in to separate relay instructions
+  from followback.
 
 ## [0.43.0] - 2026-12-28
 
