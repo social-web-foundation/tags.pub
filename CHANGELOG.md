@@ -11,14 +11,29 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.43.1] - 2026-12-29
+
+### Added
+
+- Give `@_followback@tags.pub` an avatar and an expanded profile explaining
+  which posts get boosted and how to opt in.
+- Run lint, unit tests, and database integration tests on pushes to `main`.
+  Check the GitHub Actions workflow with actionlint on `main` and release tags.
+
 ### Changed
 
+- Separate the opt-in instructions for individuals using the follow-back bot
+  from the relay setup instructions for server administrators.
+- Clarify which Mastodon versions support hiding bot notifications.
 - Replace StandardJS with ESLint and neostandard for JavaScript and add
   markdownlint-cli2 for Markdown. Run both checks with `npm run lint` locally
-  and before release tests.
-- Added an avatar and a better description for the _followback bot.
-- Changed the documentation for opting in to separate relay instructions
-  from followback.
+  and before tests in CI.
+- Update the transitive dependency brace-expansion.
+
+### Fixed
+
+- Resolve ShellCheck warnings in the Docker release workflow's version
+  parsing and smoke test.
 
 ## [0.43.0] - 2026-12-28
 
@@ -915,7 +930,8 @@ unusual X-RateLimit-Reset values.
 
 - Upgrade activitypub-bot (through 0.16.3)
 
-[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.43.0...HEAD
+[Unreleased]: https://github.com/social-web-foundation/tags.pub/compare/v0.43.1...HEAD
+[0.43.1]: https://github.com/social-web-foundation/tags.pub/compare/v0.43.0...v0.43.1
 [0.43.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.1...v0.43.0
 [0.42.1]: https://github.com/social-web-foundation/tags.pub/compare/v0.42.0...v0.42.1
 [0.42.0]: https://github.com/social-web-foundation/tags.pub/compare/v0.41.0...v0.42.0
