@@ -66,3 +66,7 @@ tagbot.svg and tagbot.png images are based on
 [Tag](https://thenounproject.com/icon/tag-2028454/) by
 [Guru](https://thenounproject.com/creator/gurupurnima4/). Available under the
 Creative Commons Attribution license.
+
+followback.png is based on [cycle](https://thenounproject.com/icon/cycle-8362682/)
+by [Larea](https://thenounproject.com/creator/lareadesign/). Available under the
+Creative Commons Attribution license.

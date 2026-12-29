@@ -16,6 +16,7 @@ and this project adheres to
 - Replace StandardJS with ESLint and neostandard for JavaScript and add
   markdownlint-cli2 for Markdown. Run both checks with `npm run lint` locally
   and before release tests.
+- Added an avatar and a better description for the _followback bot.
 
 ## [0.43.0] - 2026-12-28
 
