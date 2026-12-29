@@ -111,36 +111,42 @@
     <p>
       You can opt in to sharing your content with tags.pub in multiple ways.
     </p>
-    <p>
-      The first data source is Fediverse servers that opt in to extend their users&apos; reach by participating in
-      tags.pub directly. They use tags.pub as a relay. Note that unlike
-      most relays, tags.pub does not share all public data with all servers -- the follow and boost mechanism described
-      above is used instead. So, content flows in just one direction across the relay interface.
-    </p>
-    <p>
-      Server administrators can add the tags.pub relay in their server preferences. For Mastodon servers, add
-      <code>https://tags.pub/user/_____relay_____/inbox</code>. For Pleroma and compatible servers, add
-      <code>https://tags.pub/user/_____relay_____</code>. (That&apos;s the word &quot;relay&quot; with five underscores in front
-      and after, to distinguish it from an actual hashtag!)
-    </p>
-    <p>
-      Disabling and/or deleting the tags.pub relay account from your server settings <strong>should</strong> stop any
-      further content from going to tags.pub.
-    </p>
-    <p>
-      Unlike most relays, users are notified when their content is
-      shared. Individual users can <a href="#optout">opt out</a> of tags.pub,
-      even if their server is opted in.
-    </p>
-    <p>
-      The second option, if you are not a server administrator, is to connect to
-      the tags.pub followback bot. Search for <code>@_followback@tags.pub</code>
-      in your search interface. Follow that account. It will follow you back. After that point, any public notes will be boosted by the appropriate tags.pub bot. It will not share any private or followers-only notes.
-    </p>
-    <p>
-      If your Fediverse server does not use the Mastodon or Pleroma relay interfaces, and you want to provide a data
-      feed to tags.pub, please add an issue to GitHub.
-    </p>
+    <section id="followback">
+      <h3>Followback bot</h3>
+      <p>
+        The easiest option, if you are not a server administrator, is to connect to
+        the tags.pub followback bot. Search for <code>@_followback@tags.pub</code>
+        in your search interface. Follow that account and it will follow you back. After that point, public notes with hashtags will be boosted by the appropriate tags.pub bot. tags.pub will not share any private or followers-only notes.
+      </p>
+    </section>
+    <section id="relay">
+      <h3>Relay</h3>
+      <p>
+        The second data source is Fediverse servers that opt in to extend their users&apos; reach by participating in
+        tags.pub directly. They use tags.pub as a relay. Note that unlike
+        most relays, tags.pub does not share all public data with all servers -- the follow and boost mechanism described
+        above is used instead. So, content flows in just one direction across the relay interface.
+      </p>
+      <p>
+        Server administrators can add the tags.pub relay in their server preferences. For Mastodon servers, add
+        <code>https://tags.pub/user/_____relay_____/inbox</code>. For Pleroma and compatible servers, add
+        <code>https://tags.pub/user/_____relay_____</code>. (That&apos;s the word &quot;relay&quot; with five underscores in front
+        and after, to distinguish it from an actual hashtag!)
+      </p>
+      <p>
+        Disabling and/or deleting the tags.pub relay account from your server settings <strong>should</strong> stop any
+        further content from going to tags.pub.
+      </p>
+      <p>
+        Unlike most relays, users are notified when their content is
+        shared. Individual users can <a href="#optout">opt out</a> of tags.pub,
+        even if their server is opted in.
+      </p>
+      <p>
+        If your Fediverse server does not use the Mastodon or Pleroma relay interfaces, and you want to provide a data
+        feed to tags.pub, please add an issue to GitHub.
+      </p>
+    </section>
     <p>
       tags.pub used to use open registration relay servers as another data source, but <a href="https://socialwebfoundation.org/2026/06/28/unsubscribing-tags-pub-from-open-registration-relays/">no longer does</a>.
     </p>
@@ -157,7 +163,7 @@
     </p>
     <p>
       tags.pub <em>does</em> store <code>Announce</code> (aka boost) activities for each content item a hashtag account
-      shares. These activities do have metadata, like timestamps. tags.pub uses block-respecting boosts; the activity
+      shares. These activities do have metadata, like timestamps. tags.pub uses <strong>block-respecting boosts</strong>; the activity
       only includes the link to the content, and not the content itself. If an account you blocked, or an account on a
       server you blocked, follows a tags.pub account, they should not be able to see your content.
     </p>
@@ -216,7 +222,7 @@
         For small servers with tens or hundreds of users, a lot of content never arrives in their inbox. Even for medium or large servers, the server doesn&apos;t receive everything the Fediverse has to offer.
       </p>
       <p>
-        And a lot of Fediverse server software does not support following a hashtag at all!
+        A lot of Fediverse server software does not support following a hashtag at all!
       </p>
       <p>
         tags.pub is an attempt to bring more tagged content to more people on the Fediverse. It spreads tagged public content more broadly, but still respects the author&apos;s wishes for privacy.
@@ -234,7 +240,7 @@
       <p>
         If your server uses
         <a href="https://joinmastodon.org/">Mastodon</a>
-        4.6, you can disable notifications from bots. Here's how:
+        4.6 or later, you can disable notifications from bots. Here's how:
       </p>
       <ul>
         <li>In the Mastodon Web UI, click Notifications (the bell icon) to view your notifications.</li>
